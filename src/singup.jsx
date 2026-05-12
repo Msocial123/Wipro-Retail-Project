@@ -7,7 +7,7 @@ function Signup() {
   const navigate = useNavigate();
 
   const [form, setForm] = useState({
-    fullname: "",
+    fullname: "murali mohan",
     email: "",
     password: "",
   });
